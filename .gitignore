@@ -1,0 +1,41 @@
+# Build output
+build/
+cmake-build-*/
+debug/
+release/
+Debug/
+Release/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Qt generated files
+*.pro.user
+*.pro.user.*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Qt Creator local settings
+.qtcreator/
+
+# Binaries and object files
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
